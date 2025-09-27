@@ -1,0 +1,14 @@
+/home/keno/samedi_27/list/bin/Debug/net8.0/list
+/home/keno/samedi_27/list/bin/Debug/net8.0/list.deps.json
+/home/keno/samedi_27/list/bin/Debug/net8.0/list.runtimeconfig.json
+/home/keno/samedi_27/list/bin/Debug/net8.0/list.dll
+/home/keno/samedi_27/list/bin/Debug/net8.0/list.pdb
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.GeneratedMSBuildEditorConfig.editorconfig
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.AssemblyInfoInputs.cache
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.AssemblyInfo.cs
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.csproj.CoreCompileInputs.cache
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.dll
+/home/keno/samedi_27/list/obj/Debug/net8.0/refint/list.dll
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.pdb
+/home/keno/samedi_27/list/obj/Debug/net8.0/list.genruntimeconfig.cache
+/home/keno/samedi_27/list/obj/Debug/net8.0/ref/list.dll
